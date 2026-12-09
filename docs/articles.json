@@ -1,5 +1,40 @@
 [
   {
+    "title": "Next-Gen Audio Intelligence: Exploring Cohere's Transcribe 2.0 ASR Model",
+    "slug": "cohere-transcribe-2-0-automatic-speech-recognition",
+    "tldr": "CohereLabs has released cohere-transcribe-2.0, a powerful automatic speech recognition model integrated directly into the HuggingFace ecosystem. Built on the cohere_asr_v2 architecture and serialized with Safetensors, it offers developers a fast and reliable framework for audio transcription.",
+    "read_time": "4 min read",
+    "tags": [
+      "ASR",
+      "Transformers",
+      "Cohere",
+      "Audio",
+      "Safetensors"
+    ],
+    "content": "<h3>The Problem: Scaling Accurate Audio Transcription</h3><p>Converting spoken audio into accurate, structured text at scale remains a persistent challenge for developers building voice-enabled applications, meeting summarizers, and enterprise analytics pipelines. Traditional speech recognition models often suffer from slow inference speeds, complex deployment requirements, or insecure weight formats that complicate production deployment. As developer demand for seamless multimodal workflows grows, there is an urgent need for optimized, safe, and standardized Automatic Speech Recognition (ASR) foundation models.</p><h3>Architecture & Key Features: Inside Cohere Transcribe 2.0</h3><p>The release of <strong>CohereLabs/cohere-transcribe-2.0</strong> addresses these modern speech-to-text demands. Designed around Cohere's custom <code>cohere_asr_v2</code> architecture, the model is fully integrated with the Hugging Face <code>transformers</code> ecosystem to provide efficient audio processing out of the box.</p><ul><li><strong>Custom ASR Architecture:</strong> Powered by the updated <code>cohere_asr_v2</code> design, tuned specifically for robust sequence-to-sequence audio modeling.</li><li><strong>Safetensors Format:</strong> Distributed using HuggingFace's <code>safetensors</code> format, ensuring fast weight loading speeds while eliminating the safety risks associated with legacy pickle formats.</li><li><strong>Transformers Ecosystem Compatibility:</strong> Fits natively into standard pipelines, enabling developers to leverage standard APIs for inference, quantization, and fine-tuning.</li></ul><h3>Quick Start & Practical Use Case</h3><p>Deploying <strong>CohereLabs/cohere-transcribe-2.0</strong> requires minimal boilerplate code. Using the standard Hugging Face <code>transformers</code> library, developers can load the model pipeline and start transcribing audio files in just a few lines of Python.</p><pre><code>from transformers import pipeline\n\n# Load the Cohere Transcribe 2.0 ASR pipeline\ntranscriber = pipeline(\n    task=\"automatic-speech-recognition\",\n    model=\"CohereLabs/cohere-transcribe-2.0\"\n)\n\n# Transcribe an audio file\nresult = transcriber(\"sample_audio.wav\")\nprint(\"Transcription:\", result[\"text\"])</code></pre><h3>Why It Matters</h3><p>With a community score of 494 points on Hugging Face, <strong>CohereLabs/cohere-transcribe-2.0</strong> highlights the strong open-source momentum surrounding specialized audio models. As AI architectures shift toward voice agents and real-time interaction, standardized ASR models built with performance and security in mind are becoming critical building blocks for modern engineering teams.</p><blockquote>Check out the model weights and community discussions on the official <a href=\"https://huggingface.co/CohereLabs/cohere-transcribe-2.0\">CohereLabs/cohere-transcribe-2.0 HuggingFace Repository</a>.</blockquote>",
+    "id": "hf:CohereLabs/cohere-transcribe-2.0",
+    "status": "published",
+    "created_at": 1796802830113,
+    "item": {
+      "id": "hf:CohereLabs/cohere-transcribe-2.0",
+      "src": "HuggingFace",
+      "name": "CohereLabs/cohere-transcribe-2.0",
+      "desc": "automatic-speech-recognition",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "score": 494,
+      "lang": "",
+      "topics": [
+        "transformers",
+        "safetensors",
+        "cohere_asr_v2",
+        "automatic-speech-recognition",
+        "audio"
+      ],
+      "created": "2026-12-04T16:26:20.000Z"
+    },
+    "published_at": 1796802834124
+  },
+  {
     "title": "Zword: The Fast, AI-Native Reverse Engineering Engine Powered by Rust",
     "slug": "zword-fast-ai-native-reverse-engineering-engine",
     "tldr": "Zword is a high-performance reverse engineering engine written in Rust that allows AI agents to decompile entire binaries into clean C pseudocode in seconds. Designed natively for the Model Context Protocol (MCP), it enables LLMs to audit executables, firmware, and libraries with exact byte-level verification.",
