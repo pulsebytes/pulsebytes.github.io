@@ -25,7 +25,7 @@ window.PULSEBYTE = {
       "article_bottom": true,
       "sidebar": true
     },
-    "custom_code": ""
+    "custom_code": "<!-- admitad.banner: 983d46kar5a4d1918890f50bb56640 Notta AI WW -->\n<a target=\"_blank\" rel=\"nofollow\" href=\"https://ypetp.com/g/983d46kar5a4d1918890f50bb56640/?i=4\"><img width=\"1200\" height=\"628\" border=\"0\" src=\"https://ad.admitad.com/b/983d46kar5a4d1918890f50bb56640/\" alt=\"Notta AI WW\"/></a>\n<!-- /admitad.banner -->"
   },
   "sponsors": [
     {
@@ -44,7 +44,7 @@ window.PULSEBYTE = {
         "article_bottom": true,
         "sidebar": true
       },
-      "custom_code": ""
+      "custom_code": "<!-- admitad.banner: 983d46kar5a4d1918890f50bb56640 Notta AI WW -->\n<a target=\"_blank\" rel=\"nofollow\" href=\"https://ypetp.com/g/983d46kar5a4d1918890f50bb56640/?i=4\"><img width=\"1200\" height=\"628\" border=\"0\" src=\"https://ad.admitad.com/b/983d46kar5a4d1918890f50bb56640/\" alt=\"Notta AI WW\"/></a>\n<!-- /admitad.banner -->"
     }
   ]
 };
