@@ -1,5 +1,39 @@
 [
   {
+    "title": "Unmodified iOS on Android: How tiann/iDroid Runs Apple's OS at Native Speed",
+    "slug": "idroid-ios-on-android-native-xnu",
+    "tldr": "iDroid enables Android devices to run unmodified iOS directly inside an ordinary application without root, flashing, or hypervisors. By substituting Apple's XNU kernel with a custom binary layer called ikernel, iOS code executes natively on arm64 chips at up to 120 FPS.",
+    "read_time": "4 min read",
+    "tags": [
+      "Android",
+      "iOS",
+      "Virtualization",
+      "C++",
+      "Systems Programming"
+    ],
+    "content": "<h3>The Problem: The Mobile OS Divide and Heavy Emulation</h3><p>Historically, running iOS outside of Apple's ecosystem required expensive hardware, complex macOS setups, or sluggish CPU emulators like QEMU. For developers, security researchers, and mobile enthusiasts, exploring iOS binaries on non-Apple hardware meant choosing between severe performance bottlenecks or risky system modifications like rooting and custom bootloader flashing.</p><blockquote>Traditional mobile virtualization layers either require intrusive root access or heavy binary translation that kills frame rates and user experience.</blockquote><p>Achieving native performance for dual-OS experimentation without damaging the host device's operating system has long been considered an elusive goal in mobile system engineering.</p><h3>Architecture & Key Features: Inside ikernel</h3><p><strong>tiann/iDroid</strong> disrupts traditional mobile virtualization by running unmodified arm64 iOS binaries natively on Android CPU hardware. Written primarily in C++, the project operates entirely within a standard Android application container without requiring root access, flashing custom ROMs, or deploying a hypervisor.</p><p>Under the hood, iDroid achieves native speed by replacing Apple's proprietary XNU kernel with a bespoke runtime component named <code>ikernel</code>. Because both modern iOS and Android run on arm64 hardware, iOS CPU instructions execute directly on your smartphone's physical cores without translation layers.</p><ul><li><strong>Zero Host Modifications:</strong> Runs inside an ordinary app container. Switching away leaves iOS running in the background, while force-stopping or uninstalling the app cleanly removes the environment without touching Android system files.</li><li><strong>Native Execution Speed:</strong> Without CPU emulation, initial system setup completes quickly, booting iOS to the Home Screen in under a minute.</li><li><strong>Hardware Graphics Acceleration:</strong> Direct mapping allows Metal graphics to run on supported mobile GPUs, delivering smooth rendering performance up to 120 FPS.</li><li><strong>No Apple Code Included:</strong> To remain clean and legally compliant, iDroid packages zero proprietary Apple software. Instead, the application downloads official firmware packages directly from Apple's servers onto your device during initial setup.</li></ul><h3>Quick Start & Practical Use Case</h3><p>Trying iDroid requires no developer flags, unlock codes, or fastboot commands. The entire environment operates in user space:</p><ul><li>Download the latest pre-compiled APK release from the official repository at <a href=\"https://github.com/tiann/iDroid\">tiann/iDroid</a>.</li><li>Install the APK on a compatible arm64 Android device using the standard installer.</li><li>Launch the app to initiate the automated setup wizard, which fetches the required firmware payload directly from Apple.</li><li>Allow <code>ikernel</code> to initialize the environment and launch directly into the iOS interface.</li></ul><p>Because the environment runs as a sandboxed Android app, your primary OS data remains completely safe throughout the process.</p><h3>Why It Matters: Redefining Mobile Virtualization</h3><p>Amassing over <strong>4,860 GitHub stars</strong>, iDroid represents a massive breakthrough in user-space kernel translation. Author <code>tiann</code> has demonstrated that complex operating system environments can be decoupled from their underlying kernels and hosted inside containerized mobile environments without performance loss.</p><p>While the project remains an active work in progress, its ability to deliver hardware-accelerated graphics and native arm64 execution marks an exciting leap forward for cross-platform research and mobile systems architecture.</p><blockquote>Check out the source code, download the APK, or contribute to the project on the <a href=\"https://github.com/tiann/iDroid\">tiann/iDroid GitHub repository</a>.</blockquote>",
+    "id": "gh:1489890511",
+    "status": "published",
+    "created_at": 1796980223355,
+    "item": {
+      "id": "gh:1489890511",
+      "src": "GitHub",
+      "name": "tiann/iDroid",
+      "desc": "Open an app. You're in iOS.",
+      "url": "https://github.com/tiann/iDroid",
+      "score": 4860,
+      "lang": "C++",
+      "topics": [
+        "android",
+        "ios",
+        "virtual-machine"
+      ],
+      "created": "2026-12-09T12:52:57Z",
+      "blurb": "It translates iOS XNU syscalls to Linux without emulation, proving unmodified iOS user space can run natively inside Android apps."
+    },
+    "published_at": 1796980234448
+  },
+  {
     "title": "Next-Gen Audio Intelligence: Exploring Cohere's Transcribe 2.0 ASR Model",
     "slug": "cohere-transcribe-2-0-automatic-speech-recognition",
     "tldr": "CohereLabs has released cohere-transcribe-2.0, a powerful automatic speech recognition model integrated directly into the HuggingFace ecosystem. Built on the cohere_asr_v2 architecture and serialized with Safetensors, it offers developers a fast and reliable framework for audio transcription.",
