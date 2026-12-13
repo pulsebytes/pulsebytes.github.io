@@ -1,5 +1,41 @@
 [
   {
+    "title": "Zero Refusals, Zero Setup: How all-uncensored-ai Automates Local LLM Deployment",
+    "slug": "all-uncensored-ai-automates-local-llm-deployment",
+    "tldr": "Configuring local LLMs usually means navigating complex VRAM calculations, model quantizations, and default context caps. The open-source project 51bodila/all-uncensored-ai automates hardware detection, selects optimal uncensored GGUF models, and tunes Ollama with expanded context windows in a single command.",
+    "read_time": "4 min read",
+    "tags": [
+      "Local AI",
+      "Ollama",
+      "LLM",
+      "Python",
+      "CLI"
+    ],
+    "content": "<h3>The Problem: Cloud Refusals and Local Configuration Fatigue</h3><p>Mainstream cloud AI assistants frequently refuse or hedge on harmless queries due to overly restrictive alignment guardrails. Beyond privacy concerns and forced server logging, developers seeking refuge in self-hosted local models face a daunting technical hurdle: choosing the right model build, matching GGUF quantization sizes against available VRAM/RAM, and wrestling with driver installations.</p><p>Furthermore, standard local runners like Ollama default to a restrictive 4K context window on GPUs under 24 GB of VRAM. This causes extended chat sessions to forget initial instructions. Manually indexing over a hundred uncensored or abliterated builds to find the sweet spot for your exact GPU and memory specs turns what should be a quick deployment into hours of manual research.</p><h3>Architecture & Key Features: Intelligent Hardware-Aware Deployment</h3><p>The open-source tool <strong>51bodila/all-uncensored-ai</strong> (also known as <code>uai</code>) eliminates this friction by acting as an automated setup engine and model curator for local LLMs. Built with Python, it operates directly on your machine or phone to inspect hardware capabilities and orchestrate local deployments.</p><p>Key components and automated workflow include:</p><ul><li><strong>Automated Device Profiling:</strong> Inspects system VRAM, total RAM, and available disk storage to establish exact hardware constraints before fetching models.</li><li><strong>Model Selection Engine:</strong> Evaluates system metrics against a database of over 100 ranked models—including abliterated builds side-by-side with original releases—and downloads the highest-performing model that safely fits your specs.</li><li><strong>Context Window Auto-Tuning:</strong> Installs Ollama automatically and creates a customized <code>my-ai</code> model profile. It overrides default limitations to scale context sizes from 8K up to 64K based on your unused system memory.</li><li><strong>Built-in Refusal & Speed Benchmarking:</strong> Features a dedicated <code>uai test</code> command that runs performance benchmarks and fires 20 harmless questions that commercial cloud models typically refuse.</li><li><strong>Cross-Platform Support:</strong> Offers seamless execution across Linux, macOS, Windows, as well as step-by-step model file options for iOS and Android devices.</li></ul><h3>Quick Start & Practical Use Case</h3><p>Getting a tuned, uncensored local model running requires just one command executed in your terminal environment. The CLI checks your system hardware, installs Ollama if missing, pulls the appropriate uncensored weights, builds your dynamic context profile, and launches the chat session.</p><p>To get started using the repository from <a href=\"https://github.com/51bodila/all-uncensored-ai\">51bodila/all-uncensored-ai</a>, execute the CLI installer directly:</p><p><code>npx uai</code></p><p>If you prefer running via Python directly from source:</p><p><code>git clone https://github.com/51bodila/all-uncensored-ai.git<br>cd all-uncensored-ai<br>python uai.py</code></p><p>Once installed, you can benchmark model throughput and evaluate standard refusal responses at any time by running:</p><p><code>uai test</code></p><h3>Why It Matters: Frictionless Sovereignty for Local AI</h3><p>With <strong>5,768 GitHub stars</strong>, <code>51bodila/all-uncensored-ai</code> addresses a major usability gap in the open-source AI ecosystem. While open-weight models have rapidly advanced, the configuration pipeline needed to extract maximum performance from diverse hardware has remained fragmented. By abstracting context tuning, quantization matching, and runtime management into a single zero-config script, the project makes private, unrestricted artificial intelligence accessible to every developer.</p><blockquote><p>Explore the source code, inspect phone deployment guides, and inspect model rankings on GitHub: <a href=\"https://github.com/51bodila/all-uncensored-ai\">51bodila/all-uncensored-ai</a></p></blockquote>",
+    "id": "gh:1491559010",
+    "status": "published",
+    "created_at": 1797150797359,
+    "item": {
+      "id": "gh:1491559010",
+      "src": "GitHub",
+      "name": "51bodila/all-uncensored-ai",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "score": 5768,
+      "lang": "Python",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai"
+      ],
+      "created": "2026-12-10T16:25:28Z",
+      "blurb": "It automatically benchmarks your hardware, selects the optimal uncensored model, and configures Ollama for completely private local AI."
+    },
+    "published_at": 1797150806244
+  },
+  {
     "title": "Full iOS on Windows Without WSL: Inside the vphone-windows Vulkan Architecture",
     "slug": "full-ios-on-windows-vphone-windows-vulkan-qemu",
     "tldr": "vphone-windows brings native iOS virtualization to x86-64 Windows using a customized ARM64 QEMU JIT compiler and Vulkan-accelerated GPU rendering. Operating entirely outside WSL or Linux VMs, it unlocks exciting possibilities for cross-platform mobile security research.",
