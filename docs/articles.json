@@ -1,5 +1,41 @@
 [
   {
+    "title": "Inside DeskDive: The Lightweight ~17 MB Rust Alternative to OpenAI Skydive",
+    "slug": "inside-deskdive-rust-alternative-to-openai-skydive",
+    "tldr": "DeskDive is a high-performance, ~17 MB Rust-native computer-use desktop agent delivering sub-6 ms screen captures across Linux, Windows, and macOS. By supporting DeepSeek, Gemini Live, Ollama, and stdio MCP integrations, it provides a fast, model-agnostic alternative to proprietary desktop automation.",
+    "read_time": "4 min read",
+    "tags": [
+      "Rust",
+      "Computer-Use",
+      "Desktop Agent",
+      "DeepSeek",
+      "MCP"
+    ],
+    "content": "<h3>The Problem: The Latency and Bloat of Computer-Use Agents</h3><p>As autonomous desktop agents transition from experimental research into daily workflows, developers face two major bottlenecks: heavy runtime footprints and poor capture latency. Traditional computer-use frameworks often bundle heavy dependencies or electron-based wrappers, leading to slow response cycles and excessive system overhead. Furthermore, proprietary desktop agent runtimes lock teams into specific cloud providers, restricting model flexibility and privacy controls.</p><p>When operating computer-use agents—where local clicks, vision feedback, and tool invocation happen in quick succession—every millisecond matters. Developers need a lightweight, ultra-fast agent execution runtime that works natively across platforms without forcing a specific backend model.</p><h3>2. Architecture & Key Features of DeskDive</h3><p><strong>lymvista/DeskDive</strong> solves these operational bottlenecks by providing a compiled, native Rust alternative designed for high-frequency computer-use interactions. Clocking in at roughly 17 MB, it strips away unnecessary runtime bloat while offering sub-6 ms screen capture performance across Linux, Windows, and macOS.</p><p>Key structural and architectural highlights include:</p><ul><li><strong>Ultra-Fast Screen Capture:</strong> Achieves sub-6 millisecond latency for local desktop captures, allowing high-speed visual reasoning feedback loops.</li><li><strong>Model-Agnostic LLM Connectivity:</strong> Works out of the box with DeepSeek, Gemini Live, local models via Ollama, or any custom API provider.</li><li><strong>stdio MCP Support:</strong> Native Model Context Protocol (MCP) integration over stdio enables direct binding to modern AI coding environments and agent frameworks.</li><li><strong>Cross-Platform Native Rust Execution:</strong> Built with Rust (1.89+), DeskDive offers binary-level execution on Linux, macOS, and Windows with dual MIT/Apache-2.0 licensing.</li></ul><h3>3. Quick Start & Practical Use Case</h3><p>Getting started with <code>lymvista/DeskDive</code> is simple thanks to its single pre-compiled binary model. To integrate DeskDive as an MCP tool for your coding assistant or run desktop automation scripts, start by checking the official repository releases.</p><p>To plug DeskDive into your existing MCP-enabled agent stack via stdio, configure your tool manifest to launch the local binary:</p><pre><code>{\n  \"mcpServers\": {\n    \"deskdive\": {\n      \"command\": \"./deskdive\",\n      \"args\": [\"--stdio\"]\n    }\n  }\n}</code></pre><p>Once connected, your agent can orchestrate low-latency computer operations—capturing local desktop states in under 6 milliseconds and issuing mouse or keyboard events driven by local models like Ollama or high-speed cloud providers like DeepSeek.</p><h3>4. Why It Matters: Open-Source Performance for Desktop Autonomy</h3><p>With over <strong>2,669 GitHub stars</strong>, <code>lymvista/DeskDive</code> has quickly captured developer interest by demonstrating that desktop control runtimes don't need to be resource-heavy. By combining Rust's native speed with open standards like MCP and broad LLM support, DeskDive gives developers full sovereignty over their automation workflows without vendor lock-in.</p><blockquote><p>Explore the source code, inspect benchmarks, and start building native desktop agents by visiting the official repository: <a href=\"https://github.com/lymvista/DeskDive\">https://github.com/lymvista/DeskDive</a></p></blockquote>",
+    "id": "gh:1497571407",
+    "status": "published",
+    "created_at": 1797598003270,
+    "item": {
+      "id": "gh:1497571407",
+      "src": "GitHub",
+      "name": "lymvista/DeskDive",
+      "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "url": "https://github.com/lymvista/DeskDive",
+      "score": 2669,
+      "lang": "Rust",
+      "topics": [
+        "codex",
+        "computer-use",
+        "computer-use-agent",
+        "deepseek",
+        "desktop-agent"
+      ],
+      "created": "2026-12-15T09:45:49Z",
+      "blurb": "DeskDive provides ultra-fast sub-6ms desktop control using Rust and your choice of LLM or coding agent."
+    },
+    "published_at": 1797598052568
+  },
+  {
     "title": "Zero Refusals, Zero Setup: How all-uncensored-ai Automates Local LLM Deployment",
     "slug": "all-uncensored-ai-automates-local-llm-deployment",
     "tldr": "Configuring local LLMs usually means navigating complex VRAM calculations, model quantizations, and default context caps. The open-source project 51bodila/all-uncensored-ai automates hardware detection, selects optimal uncensored GGUF models, and tunes Ollama with expanded context windows in a single command.",
