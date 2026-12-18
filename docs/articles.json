@@ -1,5 +1,41 @@
 [
   {
+    "title": "Meet Opensky: The Open-Source AI Desktop Agent Powered by ChatGPT, Gemini, and Ollama",
+    "slug": "opensky-open-source-desktop-agent-alternative",
+    "tldr": "Opensky brings hands-free computer control to macOS, Windows, and Linux through voice and text commands. Serving as an open-source alternative to proprietary desktop agents like OpenAI Skydive, it lets developers run tasks using ChatGPT, Gemini Live, or completely offline via Ollama and Whisper.",
+    "read_time": "4 min read",
+    "tags": [
+      "AI Agents",
+      "Computer Use",
+      "Open Source",
+      "JavaScript",
+      "Desktop Automation"
+    ],
+    "content": "<h3>The Problem: Closed Ecosystems and Privacy Risks in Desktop Automation</h3><p>Proprietary autonomous desktop agents—such as OpenAI Skydive—have demonstrated immense potential by allowing users to navigate desktop user interfaces using natural language. However, these proprietary solutions present major drawbacks for privacy-conscious developers and power users: mandatory cloud lock-in, restrictive subscriptions, and a lack of platform transparency.</p><p>Developers need a cross-platform computer-use framework that provides granular control over the AI engine powering the agent. Whether you want to leverage your existing ChatGPT subscription, connect custom API endpoints like Gemini Live, or run strictly offline to safeguard confidential data, closed ecosystems fail to provide this flexibility.</p><h3>2. Architecture & Key Features: How saadkamal/opensky Works</h3><p>The open-source project <strong>saadkamal/opensky</strong> addresses these pain points by offering a powerful, cross-platform alternative built with JavaScript that runs seamlessly across macOS, Windows, and Linux. Designed for both voice and text interactions, Opensky acts as an intelligent layer between your commands and the desktop GUI.</p><ul><li><strong>Cross-Platform GUI Automation:</strong> Opensky intercepts voice or typed prompts and translates them into actual screen operations—opening applications, scanning UI elements, clicking targets, scrolling, and typing inside window forms.</li><li><strong>Flexible AI Backend:</strong> Users can sign in using their standard ChatGPT plan, bring their own API keys, or integrate Gemini Live for multi-modal processing.</li><li><strong>100% Offline & Private Mode:</strong> For complete data privacy, Opensky integrates natively with <code>Ollama</code> for local LLM reasoning and <code>Whisper</code> for on-device speech-to-text processing.</li><li><strong>Global Accessibility:</strong> Built-in support for 74 languages allows international adoption right out of the box.</li></ul><h3>3. Quick Start & Practical Use Case</h3><p>Getting started with <strong>saadkamal/opensky</strong> is simple. Voice input works out of the box immediately upon installation on macOS and Windows platforms.</p><p>To explore the repository or set up your environment:</p><ul><li>Visit the official GitHub repository: <code>https://github.com/saadkamal/opensky</code></li><li>Choose your preferred operational mode: Sign in with ChatGPT, enter an API key, or launch local inference services via <code>Ollama</code> and <code>Whisper</code>.</li></ul><p><strong>Practical Example: Hands-Free E-Commerce Navigation</strong></p><p>Imagine instructing the agent via voice: <em>\"Can you pull up the reviews for this camera?\"</em> Opensky reads the screen context, launches your browser, navigates to the relevant product page, scrolls down to locate the review section, and can even analyze visual or textual contents—such as noting that a review found for a requested pink camera model actually covers the white variant.</p><h3>4. Why It Matters: Community Impact and Future Outlook</h3><p>With over <strong>5,284 GitHub stars</strong>, <code>saadkamal/opensky</code> highlights a massive demand for open-source computer-use technologies. By giving power users control over their data, their AI backends, and their desktop interactions, Opensky serves as a key alternative to locked-down corporate agents.</p><blockquote><p>Ready to try open-source desktop control or contribute to the roadmap? Check out the source code and join community discussions on GitHub at <a href=\"https://github.com/saadkamal/opensky\">https://github.com/saadkamal/opensky</a>.</p></blockquote>",
+    "id": "gh:1496974666",
+    "status": "published",
+    "created_at": 1797598539100,
+    "item": {
+      "id": "gh:1496974666",
+      "src": "GitHub",
+      "name": "saadkamal/opensky",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 5284,
+      "lang": "JavaScript",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent"
+      ],
+      "created": "2026-12-14T22:23:08Z",
+      "blurb": "Opensky gives you full local or cloud-powered desktop automation across macOS, Windows, and Linux without vendor lock-in."
+    },
+    "published_at": 1797598560331
+  },
+  {
     "title": "Inside DeskDive: The Lightweight ~17 MB Rust Alternative to OpenAI Skydive",
     "slug": "inside-deskdive-rust-alternative-to-openai-skydive",
     "tldr": "DeskDive is a high-performance, ~17 MB Rust-native computer-use desktop agent delivering sub-6 ms screen captures across Linux, Windows, and macOS. By supporting DeepSeek, Gemini Live, Ollama, and stdio MCP integrations, it provides a fast, model-agnostic alternative to proprietary desktop automation.",
