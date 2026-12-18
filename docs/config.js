@@ -55,12 +55,12 @@ window.PULSEBYTE = {
       "cta": "Get  30% OFF →",
       "url": "https://ypetp.com/g/7gbdp8tygua4d1918890f50bb56640/",
       "slots": {
-        "home_top": true,
-        "feed_native": true,
-        "article_top": true,
+        "home_top": false,
+        "feed_native": false,
+        "article_top": false,
         "article_mid": true,
-        "article_bottom": true,
-        "sidebar": true
+        "article_bottom": false,
+        "sidebar": false
       },
       "custom_code": ""
     }
